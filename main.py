@@ -13,7 +13,6 @@ async def read_root():
     return {"Hello": "World"}
 
 @app.post("/webhooks/orders/create")
-async def create_order_webhook(order: Order):
-    return {"message": f"Order created for {order.customer_name}", 
-            "order": order, "Amount": order.total_amount}
+async def create_order_webhook():
+    return {"message": "Order created webhook received successfully."}
     
